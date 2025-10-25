@@ -1,0 +1,338 @@
+/*
+Theme Name: Local 1857
+Theme URI: https://twodogsdev.com
+Author: Two Dogs Web Development
+Author URI: https://twodogsdev.com
+Description: A KCLS Voice Theme from Two Dogs Web Development
+Version: 1.2.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: local1857
+*/
+
+.local1857-section-content {
+  margin: 1rem auto;
+  padding: 1rem;
+  max-width: 1800px;
+  
+}
+
+.local1857-section-heading {
+  font-size: 3rem;
+  padding-right: 1.25rem;
+  border-bottom: var(--wp--preset--color--kcls-voice-green) 2px solid;
+}
+
+.local1857-section-heading + .wp-block-buttons {
+  min-width: 150px;
+}
+
+.local1857-hero-left {
+  max-width: 800px;
+}
+
+.local1857-hero-left > p {
+  font-size: 1.25rem;
+}
+
+.local1857-action-bar {
+  padding: 5rem;
+}
+
+.local1857-action-bar .wp-block-buttons {
+  min-width: 150px;
+}
+
+.local1857-menu-card {
+  max-width: 300px;
+  padding: 1.2rem;
+  justify-content: space-between;
+  min-height: 350px;
+  text-align: center;
+}
+
+.local1857-menu-card > p {
+  max-width: 80%;
+  line-height: 1.1rem;
+  font-size: 0.8rem;
+}
+
+.local1857-menu-container {
+  justify-content: space-around !important;
+}
+
+.local1857-blog-content {
+  max-width: 60vw;
+  margin: auto;
+}
+
+.local1857-blog-post-details {
+  width: 100%;
+  background-color: var(--wp--preset--color--kcls-voice-blue);
+  color: var(--wp--preset--color--kcls-voice-white);
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+}
+
+.local1857-blog-post-details p,
+.local1857-blog-post-details a {
+  color: var(--wp--preset--color--kcls-voice-white);
+}
+
+.local1857-post-content {
+  padding: 2rem 0;
+}
+
+/* **************** */
+/* *  Posts Page  * */
+/* **************** */
+
+.local1857-posts-page-template > li{
+  padding: 1rem;
+  margin: 1rem;
+  border: solid 1px rgba(0, 0, 0, 0.1);
+	border-radius: 0.5rem;
+	box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.4);
+}
+
+.local1857-posts-page-title{
+  font-size: 1.25rem;
+  padding: 0.5rem 0;
+  font-weight: bold;
+  text-align: center;
+  margin: 0;
+}
+
+.local1857-posts-page-title a{
+  text-decoration: none;
+  color: black;
+  line-height: 1.2rem;
+}
+
+.local1857-posts-page-date{
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.wp-block-post-featured-image img.local1857-default-thumbnail{
+  /* max-width: 300px; */
+  display: none;
+}
+
+/* ******************* */
+/* *   Blog Sidebar  * */
+/* ******************* */
+
+.local1857-recent-blogs {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-width: 600px;
+}
+
+.local1857-recent-blogs > li {
+  font-size: 0.75rem;
+  max-width: 300px;
+  color: var(--wp--preset--color--kcls-voice-black);
+  padding: 0.5rem;
+}
+
+.local1857-recent-blogs > li > .wp-block-latest-posts__post-title {
+  display: inline-block;
+  color: var(--wp--preset--color--kcls-voice-black);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.15rem;
+  border-bottom: solid 2px var(--wp--preset--color--kcls-voice-green);
+}
+
+.local1857-recent-blogs > li > .wp-block-latest-posts__featured-image {
+  padding-bottom: 1rem;
+}
+
+.wp-block-latest-posts__post-author {
+  margin-top: 1.2rem;
+}
+
+.local1857-read-more-link {
+  margin-top: 1rem;
+  color: var(--wp--preset--color--kcls-voice-green);
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.local1857-blog-right-sidebar {
+  padding: 0 1rem;
+  border-left: 1px solid var(--wp--preset--color--kcls-voice-green);
+}
+
+h2.local1857-post-title {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+/* ******************** */
+/* *   1857 Header    * */
+/* ******************** */
+.local1857-header {
+  position: absolute;
+  top: 30px;
+  z-index: 2;
+  padding: 0 1rem;
+  width: 100%;
+  color: var(--wp--preset--color--kcls-voice-white);
+}
+
+.local1857-header a {
+  padding: 0 0.5rem;
+}
+
+.local1857-right-header ul > li.wp-block-navigation-item.wp-block-navigation-link > a::after{
+  position: absolute;
+  content: '';
+  width: 80%;
+  height: 2px;
+  top: 100%;
+  left: 10px;
+  background-color: var(--wp--preset--color--kcls-voice-green);
+  transition: transform 0.25s;
+  transform: scaleX(0);
+  transform-origin: right;
+}
+
+.local1857-right-header ul > li.wp-block-navigation-item.wp-block-navigation-link > a:hover::after{
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.wp-block-navigation-submenu .wp-block-navigation__submenu-container a:hover {
+box-shadow: 0 0.5em 0.5em -0.4em var(--hover);
+transform: translateY(-0.25em);
+}
+
+/* ************** */
+/* *   Search   * */
+/* ************** */
+
+.wp-block-navigation__responsive-container-open {
+  color: white;
+}
+
+.local1857-search button.wp-block-search__button.has-icon.wp-element-button{
+  background-color: var(--wp--preset--color--kcls-voice-green);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin: 0 0.75rem;
+}
+
+.local1857-search input{
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+/* ************* */
+/* * 404 Page  * */
+/* ************* */
+
+.admin-bar .local1857-404-cover {
+  height: calc(100vh - 32px);
+}
+
+.local1857-404-cover {
+  height: 100vh;
+}
+
+.local1857-404-cover .local1857-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* ************* */
+/* *  Footer   * */
+/* ************* */
+
+.local1857-footer {
+  padding: 1rem;
+}
+
+/* **************** */
+/* * Officer Card * */
+/* **************** */
+
+.local1857-card-container{
+  width: 100%;
+}
+
+.local1857-officer-card {
+  justify-content: center;
+  padding: 1rem;
+  margin: 2rem 0 !important;
+  border: solid 1px rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.4);
+  /* min-height: 250px;
+  min-width: 250px; */
+  border-radius: 1.5rem;
+  /* height: 15.625rem; */
+  /* width: 15.625rem; */
+}
+
+.local1857-officer-card figure img {
+  width: 200px;
+  height: 200px;
+}
+
+.local1857-officer-card-text-section
+{
+  gap: 0rem;
+}
+
+.local1857-officer-card h2{
+  font-size: 2rem;
+  padding: 0;
+  margin: 0;
+}
+
+.local1857-officer-card h3{
+  font-size: 1rem;
+  padding: 0;
+  margin: 0;
+  font-weight: normal;
+}
+
+.local1857-officer-card p{
+  font-size: 0.8rem;
+  padding: 0;
+  margin: 0;
+}
+
+/* ************ */
+/* *  Pages   * */
+/* ************ */
+
+/* .page .local1857-blog-content {
+  border-left: 1px solid var(--wp--preset--color--kcls-voice-green);
+  border-right: 1px solid var(--wp--preset--color--kcls-voice-green);
+} */
+
+h2.local1857-page-title {
+  font-size: 4rem;
+  padding: 1rem 0;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.wp-block-button > .wp-block-button__link:hover {
+  animation: pulse 0.5s;
+  box-shadow: 0 0 0 0.5rem transparent;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--wp--preset--color--kcls-voice-green);
+  }
+}
